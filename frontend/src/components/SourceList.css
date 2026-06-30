@@ -1,0 +1,33 @@
+.sources {
+
+    margin-top: 15px;
+
+    padding-top: 10px;
+
+    border-top: 1px solid #555;
+
+}
+
+.sources h4 {
+
+    margin-bottom: 10px;
+
+    font-size: 0.9rem;
+
+}
+
+.sources ul {
+
+    list-style: none;
+
+}
+
+.sources li {
+
+    margin-bottom: 6px;
+
+    color: #cfcfcf;
+
+    font-size: 0.9rem;
+
+}

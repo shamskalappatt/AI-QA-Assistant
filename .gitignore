@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# Uploaded PDFs
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Generated vector store files
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+
+# Environment variables
+.env
+
+# Node
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
