@@ -55,7 +55,7 @@ function UploadPanel({uploadedFiles, setUploadedFiles})
         }
         catch(error) {
             setMessage({
-                text: data.detail,
+                text: "Unable to connect to the backend.",
                 type: "error"
             });
         }
@@ -77,6 +77,13 @@ function UploadPanel({uploadedFiles, setUploadedFiles})
                     type="file"
                     accept=".pdf"
                     hidden
+                    onChange={(e) => {
+                        setSelectedFile(e.target.files[0]);
+                        setMessage({
+                            text: "",
+                            type: ""
+                        });
+                    }}
                 />
 
                 <span className="selected-file">
